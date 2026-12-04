@@ -13,3 +13,9 @@
 [submodule "forum"]
 	path = forum
 	url = https://github.com/RandithaK/Personal-WebSystem_forum.git
+[submodule "ui"]
+	path = ui
+	url = https://github.com/RandithaK/Personal-WebSystem_ui.git
+[submodule "home"]
+	path = home
+	url = https://github.com/RandithaK/Personal-WebSystem_home.git
