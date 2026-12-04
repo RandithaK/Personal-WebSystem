@@ -1,3 +1,15 @@
 [submodule "mail"]
 	path = mail
 	url = https://github.com/RandithaK/Personal-WebSystem_mail.git
+[submodule "admin"]
+	path = admin
+	url = https://github.com/RandithaK/Personal-WebSystem_admin.git
+[submodule "auth"]
+	path = auth
+	url = https://github.com/RandithaK/Personal-WebSystem_auth.git
+[submodule "blog"]
+	path = blog
+	url = https://github.com/RandithaK/Personal-WebSystem_blog.git
+[submodule "forum"]
+	path = forum
+	url = https://github.com/RandithaK/Personal-WebSystem_forum.git
